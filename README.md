@@ -2,6 +2,10 @@
 
 Aplicação de listas de compras em PHP, MySQL, HTML, CSS e JavaScript para uso local no XAMPP.
 
+Teste o projeto em produção, no link a seguir.
+
+Deply: https://meucarrinho.site.je/
+
 ## Instalação no XAMPP
 
 1. Coloque a pasta `MeuCarrinho` em `C:\xampp\htdocs`.
