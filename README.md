@@ -2,9 +2,13 @@
 
 Aplicação de listas de compras em PHP, MySQL, HTML, CSS e JavaScript para uso local no XAMPP.
 
-Teste o projeto em produção, no link a seguir.
+Teste o projeto em ambiente de produção por meio do link disponibilizado abaixo. Caso prefira não realizar um cadastro no sistema, você poderá utilizar as credenciais de acesso fornecidas a seguir.
 
 Deply: https://meucarrinho.site.je/
+
+E-mail: teste@teste.com
+
+Senha: teste123
 
 ## Instalação no XAMPP
 
